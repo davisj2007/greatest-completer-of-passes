@@ -1166,4 +1166,8 @@ bind_rows(
 
 compare_decomposition("Bart Starr", "Drew Brees")
 
+## save datasets ------
+write_csv(passing_seasons, here::here("data", "passing_seasons.csv"))
+write_csv(passing_career, here::here("data", "passing_career.csv"))
+write_csv(isolated_completion, here::here("data", "isolated_completion_effect.csv"))
 
